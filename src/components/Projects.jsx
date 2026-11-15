@@ -15,7 +15,7 @@ const projects = [
     description:
       "A full-stack mobile application for uploading and managing academic papers, built for Alliance University Students. A React Native + Expo app for uploading, browsing, and searching academic papers by subject, course, and semester. Includes user verification, file uploads (PDF/Word/Image). Backend built with Express.js, using PostgreSQL for data storage and Cloudinary for file storage. The app features a user-friendly interface, secure authentication, and efficient file management, providing students with easy access to study materials.",
     imageUrl: project1,
-    liveUrl: "http://auexamapp.tech/",
+    liveUrl: "https://auexamapp.pages.dev/",
     codeUrl: "https://github.com/HansrajS1/Au-Exam-App",
   },
   {
