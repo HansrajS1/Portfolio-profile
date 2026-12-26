@@ -16,24 +16,23 @@ import BottomNav from './components/BottomNav';
 function App() {
   return (
     <div className="bg-black pb-24 md:pb-0 overflow-x-hidden">
-
-      {/* Snowfall Animation */}
-      <Snowfall
-        color="#ffffff"
-        snowflakeCount={120}
-        speed={[0.5, 2]}
-        radius={[0.5, 3]}
-        wind={[-0.5, 1.5]}
-        style={{
-          position: 'fixed',
-          width: '100%',
-          height: '100%',
-          top: 0,
-          left: 0,
-          zIndex: 9999,
-          pointerEvents: 'none'
-        }}
-      />
+      {(new Date().getMonth() === 10 ||
+        new Date().getMonth() === 11 ||
+        new Date().getMonth() === 0) && (
+          <Snowfall
+            color="#ffffff"
+            snowflakeCount={isMobile ? 40 : 100}
+            speed={[0.5, 1.5]}
+            radius={[0.5, 3]}
+            wind={[-0.5, 1]}
+            style={{
+              position: "fixed",
+              inset: 0,
+              zIndex: 9999,
+              pointerEvents: "none",
+            }}
+          />
+        )}
 
       <Navbar />
 
